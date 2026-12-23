@@ -3,7 +3,7 @@
 学園祭で歌う Charlie Puth「Dangerously」風の伴奏（ドラム＋ベース）を Sonic Pi で実装するリポジトリ。コードは `song.rb` 1ファイルのみ。
 
 ## Build / Test / Lint
-ビルド・テスト・リンターはない。Sonic Pi アプリ（または Sonic Pi 外部 CLI）で `song.rb` を Run して確認する。この環境には Sonic Pi がなく、音の検証はできない。
+ビルド・テスト・リンターはない。構文チェックのみ `check.sh`（`ruby -c song.rb`）で行える。音の確認は Sonic Pi アプリ（または Sonic Pi 外部 CLI）で `song.rb` を Run して行う。この環境には Sonic Pi がなく、音の検証はできない。
 
 ## アーキテクチャ
 - `song.rb` は1回 Run すると曲を最初から最後まで1度だけ再生する（`live_loop` は使わない）。

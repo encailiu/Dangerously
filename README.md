@@ -6,6 +6,7 @@ Charlie Puth「Dangerously」(2016) の雰囲気をイメージした、ドラ�
 1. [Sonic Pi](https://sonic-pi.net/) を起動し、`song.rb` を開く。
 2. Run で再生する。`song` の構成どおりに最初から最後まで1回再生して終わる（現在は34小節、約80秒）。
 3. Stop で途中停止できる。
+4. 構文チェックだけ行う場合は `./check.sh`（`ruby -c song.rb`）。音の確認には Sonic Pi が必要。
 
 ## 設定（`song.rb` 先頭）
 | 変数 | 内容 |
